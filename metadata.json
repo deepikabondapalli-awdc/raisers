@@ -1,0 +1,6 @@
+{
+  "name": "PhishDesk – Aditya Campus Shield",
+  "description": "Multi-campus phishing reporting, preliminary URL/message scanning, threat review, and verified scam alert platform for Aditya Degree Colleges across Andhra Pradesh and Telangana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
